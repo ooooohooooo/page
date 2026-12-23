@@ -63,6 +63,7 @@ a:hover{
 
 .flex-item .main:hover{
     opacity: 70%;
+    cursor: pointer;
 }
 
 .modal-dialog {
