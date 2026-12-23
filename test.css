@@ -50,7 +50,7 @@ a:hover{
     margin-bottom: 1.5%;
     font-size: 18px;
     text-align: left;
-    
+    cursor: pointer;
 }
 
 .flex-item p{
@@ -63,7 +63,6 @@ a:hover{
 
 .flex-item .main:hover{
     opacity: 70%;
-    cursor: pointer;
 }
 
 .modal-dialog {
