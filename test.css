@@ -54,7 +54,7 @@ a:hover{
 
 .flex-item p{
     margin-top: 4%;
-    cursor: none;
+    cursor: default;
 }
 
 .flex-item img{
